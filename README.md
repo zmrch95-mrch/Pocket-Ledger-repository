@@ -141,8 +141,8 @@ lib/
 The UI talks to `ExpenseRepository`; screens do not issue SQL directly. The
 repository owns queries, transactions, and CSV conversion. The database schema
 is versioned through `sqflite`'s `onCreate` / `onUpgrade` callbacks. This keeps
-new capabilities (budgets, recurring expenses, charts, more reports, or sync)
-from being tightly coupled to the widgets.
+future capabilities (budgets, recurring expenses, additional report types, or
+sync) from being tightly coupled to the widgets.
 
 ## Current scope
 
