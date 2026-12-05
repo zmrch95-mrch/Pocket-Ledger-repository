@@ -364,6 +364,7 @@ class _CurrencyCategoryChart extends StatelessWidget {
             width: 150,
             height: 150,
             child: CustomPaint(
+              key: ValueKey('category-donut-$currencyCode'),
               painter: _DonutChartPainter(
                 values: totals
                     .map((item) => item.amountCents)
@@ -442,6 +443,9 @@ class _CategoryLegendRow extends StatelessWidget {
     return Row(
       children: [
         Container(
+          key: ValueKey(
+            'category-chart-color-${total.currencyCode}-${total.category}',
+          ),
           width: 10,
           height: 10,
           decoration: BoxDecoration(color: color, shape: BoxShape.circle),
@@ -552,6 +556,9 @@ class _CategoryBreakdownRow extends StatelessWidget {
               child: ClipRRect(
                 borderRadius: BorderRadius.circular(10),
                 child: LinearProgressIndicator(
+                  key: ValueKey(
+                    'category-detail-bar-${total.currencyCode}-${total.category}',
+                  ),
                   value: ratio,
                   minHeight: 8,
                   valueColor: AlwaysStoppedAnimation<Color>(color),
