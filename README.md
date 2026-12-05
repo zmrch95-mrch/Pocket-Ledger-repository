@@ -11,7 +11,7 @@ A local-first expense tracker for Windows, macOS, and Linux, built with Flutter 
 - Search by expense name or notes.
 - Filter by category and an explicitly labeled date range.
 - Sort transactions by date/time (oldest-first or newest-first) or category (A–Z or Z–A). When grouped by category, transactions within each group are newest-first.
-- Monthly totals, all-time totals, and spending by category.
+- Monthly totals, all-time totals, and monthly category spending charts grouped by currency. The Reports page shows each category's share and a matching detail bar.
 - Day-first dates (`DD-MM-YYYY`) in the interface and CSV exports.
 - Configurable display currency (EGP, USD, EUR, GBP, SAR, AED).
 - CSV import and export. The importer understands both the old Python app's

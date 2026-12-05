@@ -168,6 +168,7 @@ class AppLocalizations {
     'Next month': 'الشهر التالي',
     'Total spending': 'إجمالي الإنفاق',
     'Spending by category': 'الإنفاق حسب الفئة',
+    'Category details': 'تفاصيل الفئات',
     'Nothing to report yet': 'لا توجد بيانات للتقرير بعد',
     'There are no expenses recorded for this month. Try another month or add an expense.':
         'لا توجد مصروفات مسجلة لهذا الشهر. جرّب شهراً آخر أو أضف مصروفاً.',
